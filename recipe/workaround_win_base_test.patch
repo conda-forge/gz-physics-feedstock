@@ -1,9 +1,9 @@
 diff --git a/dartsim/CMakeLists.txt b/dartsim/CMakeLists.txt
-index 2b328b09d..9f9606d16 100644
+index 1a39a98..3f67abd 100644
 --- a/dartsim/CMakeLists.txt
 +++ b/dartsim/CMakeLists.txt
-@@ -16,6 +16,8 @@ install(
-   DESTINATION "${GZ_INCLUDE_INSTALL_DIR_FULL}")
+@@ -12,6 +12,8 @@ if (MSVC)
+ endif()
  
  gz_get_libsources_and_unittests(sources test_sources)
 +# Workaround for https://github.com/conda-forge/gz-physics-feedstock/pull/7#issuecomment-1580914751
