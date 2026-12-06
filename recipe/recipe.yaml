@@ -3,7 +3,7 @@ schema_version: 1
 context:
   component_name: physics
   repo_name: ${{ "gz-" ~ component_name }}
-  version: 7.5.0
+  version: 7.9.0
   major_version: "7"
   name: ${{ repo_name ~ major_version }}
   component_version: ${{ component_name ~ major_version }}
@@ -15,18 +15,18 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: 0394019f2b1f25ab28fb2a54aa5a7f271f7607c00bc24489e99ffa92399818d9
+    sha256: e9b51c3a7d8eb246c81c4be093fc6263d1015de5e8593cd3f6943ddf8bec1aea
     patches:
       - disable_fake_install.patch
       - use_system_gtest.patch
-      - 809.patch
+      - use_dart_collision_detector_in_tests.patch
       - if: win
         then:
           - disable_integration_tests.patch
           - workaround_win_base_test.patch
 
 build:
-  number: 7
+  number: 0
 
 outputs:
   - package:
