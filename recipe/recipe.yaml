@@ -44,7 +44,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
       host:
         - libgz-cmake3
         - libgz-plugin2
