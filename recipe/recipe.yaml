@@ -3,7 +3,7 @@ schema_version: 1
 context:
   component_name: physics
   repo_name: ${{ "gz-" ~ component_name }}
-  version: "9.6.1"
+  version: "9.6.2"
   major_version: "9"
   name: ${{ repo_name }}
   component_version: ${{ component_name ~ major_version }}
@@ -15,7 +15,7 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: df0b9ec1888954d93ce22178b97cd78f540c40175ef614ac39375a7961b2bf3c
+    sha256: ea4c7581307174b9729c3590fe47e79ade4bc28bbb5797ecbbdd3719fa74ddf9
     patches:
       - disable_fake_install.patch
       - if: win
